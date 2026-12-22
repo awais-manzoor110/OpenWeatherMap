@@ -1,6 +1,8 @@
 # use the setup method at base class
 import inspect
 import logging
+import os
+import allure
 import pytest
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
@@ -19,7 +21,7 @@ class BaseClass:
         target_element = self.driver.find_element(By.XPATH, text)
         self.driver.execute_script("arguments[0].click();", target_element)
 
-        def allure_report(self, test_name):
+    def allure_report(self, test_name):
         if not os.path.exists("./report"):
             os.makedirs("./report")
         screenshot_path = f"./report/error.png"

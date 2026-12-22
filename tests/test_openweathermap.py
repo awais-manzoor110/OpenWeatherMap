@@ -24,11 +24,12 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             test_case_name = request.node.originalname
             self.screenshot(test_case_name)
             self.allure_report(test_case_name)
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -46,9 +47,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -65,9 +67,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -84,9 +87,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -101,9 +105,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -121,9 +126,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -144,9 +150,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -169,9 +176,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
@@ -192,9 +200,10 @@ class Test_OpenWeatherMap(BaseClass):
 
         except (TimeoutException, NoSuchElementException, StaleElementReferenceException) as e:
 
-            # If an exception occurs during the test, log the exception and skip the test
+            # If an exception occurs during the test, log it, take a screenshot and fail the test
             self.logger.error(f"An exception occurred: {e}")
             self.driver.save_screenshot("report/test_case_error.png")
+            raise
 
         else:
             # If the test is successful, log a success message and the result of the test
